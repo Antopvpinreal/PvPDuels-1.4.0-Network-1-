@@ -202,3 +202,12 @@ Les dispositions, les invitations et les résultats sont sauvegardés dans `plug
 ## Compiler
 
 Avec Java 21 et Maven, lance `mvn clean package` pour Paper et `mvn -f velocity/pom.xml clean package` pour Velocity. Les JAR sont générés dans `target/` et `velocity/target/`.
+
+
+
+
+
+
+
+
+Test
