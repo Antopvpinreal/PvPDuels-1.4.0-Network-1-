@@ -1,0 +1,29 @@
+name: PvPDuels
+version: 1.4.0
+main: fr.antopvp.duels.DuelsPlugin
+api-version: '1.21.11'
+description: Duels 1v1 avec arènes configurables et kits enregistrés en jeu
+commands:
+  duel:
+    description: Configurer un défi et gérer ses duels
+    usage: /duel help
+    permission: pvpduels.play
+  duelkit:
+    description: Voir, organiser et administrer les kits de duel
+    usage: /duelkit help
+    permission: pvpduels.play
+  ff:
+    description: Déclarer forfait dans le duel en cours
+    usage: /ff
+    permission: pvpduels.play
+  duelarena:
+    description: Administrer les arènes de duel
+    usage: /duelarena help
+    permission: pvpduels.admin
+permissions:
+  pvpduels.play:
+    default: true
+  pvpduels.admin:
+    default: op
+    children:
+      pvpduels.play: true

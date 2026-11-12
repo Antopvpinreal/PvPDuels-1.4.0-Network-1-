@@ -1,0 +1,16 @@
+# Les changements de durée s'appliquent après redémarrage.
+invitation-seconds: 45
+countdown-seconds: 5
+match-seconds: 300
+max-rounds: 255
+default-kit: classic
+
+# Apparie automatiquement les joueurs qui attendent le même kit.
+queue-enabled: true
+
+network:
+  # local, lobby ou arena
+  role: local
+  # Au lobby seulement. Identifiants créés sur le serveur d’arènes.
+  # Le choix Automatique fonctionne aussi avec une liste vide.
+  arena-names: []
